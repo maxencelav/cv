@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^8.2.1"
+    "vite": "^8.2.4"
   },
   "dependencies": {
     "@fluentui/svg-icons": "^1.1.336"
